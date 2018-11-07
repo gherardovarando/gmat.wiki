@@ -4,3 +4,9 @@
 - Github CRAN [mirror](https://github.com/cran/gmat) of latest stable version of `gmat`.
 - Official CRAN [page](https://cran.r-project.org/web/packages/gmat/index.html) of `gmat`.
 - Some reference, big packages: [ggplot2](https://github.com/tidyverse/ggplot2) and [bnlearn](https://CRAN.R-project.org/package=bnlearn).
+
+### Useful commands for development
+- Generate pdf manual
+```bash
+R CMD Rd2pdf gmat/
+```
