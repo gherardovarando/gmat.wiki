@@ -17,5 +17,6 @@ R CMD check gmat_*.tar.gz --as-cran --no-manual
 ```
 - Genereating `README.md` (from R console)
 ```R
-rmarkdown::render("README.Rmd", output_format="md_document")
+rmarkdown::render("README.Rmd")
 ```
+Inside `README.Rmd` it is already specified it will be `md_document` with variant `markdown_github`.
