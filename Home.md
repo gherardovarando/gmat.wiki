@@ -6,12 +6,16 @@
 - Some reference, big packages: [ggplot2](https://github.com/tidyverse/ggplot2) and [bnlearn](https://CRAN.R-project.org/package=bnlearn).
 
 ### Useful commands for development
-- Generate pdf manual
+- Generate pdf manual (from bash console)
 ```bash
 R CMD Rd2pdf gmat/
 ```
-- Check for CRAN
+- Check for CRAN (from bash console)
 ```bash
 R CMD build .
 R CMD check gmat_*.tar.gz --as-cran --no-manual
+```
+- Genereating `README.md` (from R console)
+```R
+rmarkdown::render("README.Rmd", output_format="md_document")
 ```
