@@ -10,3 +10,8 @@
 ```bash
 R CMD Rd2pdf gmat/
 ```
+- Check for CRAN
+```bash
+R CMD build .
+R CMD check gmat_*.tar.gz --as-cran --no-manual
+```
