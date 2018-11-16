@@ -3,7 +3,7 @@
 - CRAN guide, [Writing R extensions](https://cran.r-project.org/doc/manuals/R-exts.html).
 - Github CRAN [mirror](https://github.com/cran/gmat) of latest stable version of `gmat`.
 - Official CRAN [page](https://cran.r-project.org/web/packages/gmat/index.html) of `gmat`.
-- Some reference, big packages: [ggplot2](https://github.com/tidyverse/ggplot2) and [bnlearn](https://CRAN.R-project.org/package=bnlearn).
+- Some reference, big packages: [ggplot2](https://github.com/tidyverse/ggplot2), [bnlearn](https://CRAN.R-project.org/package=bnlearn) and [igraph](https://github.com/igraph/rigraph).
 
 ### Useful commands for development
 - Generate pdf manual (from bash console)
