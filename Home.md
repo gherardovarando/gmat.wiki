@@ -19,5 +19,6 @@ Inside `README.Rmd` it is already specified it will be `md_document` with varian
 
 - Styling code following tidyverse [style guide](https://style.tidyverse.org/)
 ```R
-usethis::use_tidy_style()
+usethis::use_tidy_style() # rewrites files
+lintr::lint_package() # static check
 ```
