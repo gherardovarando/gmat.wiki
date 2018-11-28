@@ -22,3 +22,9 @@ Inside `README.Rmd` it is already specified it will be `md_document` with varian
 usethis::use_tidy_style() # rewrites files
 devtools::lint() # static check
 ```
+
+- Execute from ssh R script not linked to the terminal
+```bash
+screen -d -m Rscript <script.R> &
+```
+In that way the process won't be killed even if the ssh connection times out.
