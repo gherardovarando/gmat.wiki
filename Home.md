@@ -11,8 +11,13 @@ R CMD Rd2pdf gmat/
 R CMD build .
 R CMD check gmat_*.tar.gz --as-cran
 ```
-- Genereating `README.md` (from R console)
+- Genereating `README.md`
 ```R
 rmarkdown::render("README.Rmd")
 ```
 Inside `README.Rmd` it is already specified it will be `md_document` with variant `markdown_github`.
+
+- Styling code following tidyverse [style guide](https://style.tidyverse.org/)
+```R
+usethis::use_tidy_style()
+```
