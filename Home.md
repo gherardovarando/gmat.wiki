@@ -13,7 +13,7 @@ R CMD check gmat_*.tar.gz --as-cran
 ```
 #### Genereating `README.md`
 ```R
-rmarkdown::render("README.Rmd")
+devtools::build_readme()
 ```
 Inside `README.Rmd` it is already specified it will be `md_document` with variant `markdown_github`.
 
