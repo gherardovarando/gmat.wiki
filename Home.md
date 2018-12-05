@@ -15,7 +15,7 @@ R CMD check gmat_*.tar.gz --as-cran
 ```R
 devtools::build_readme()
 ```
-Inside `README.Rmd` it is already specified it will be `md_document` with variant `gfm`.
+Inside `README.Rmd` it is already specified it will be `md_document` with variant `gfm` (Github-Flavored Markdown).
 
 #### Installing a feature branch (e.g. "branch") in development
 ```R
