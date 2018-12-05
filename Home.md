@@ -15,8 +15,12 @@ R CMD check gmat_*.tar.gz --as-cran
 ```R
 devtools::build_readme()
 ```
-Inside `README.Rmd` it is already specified it will be `md_document` with variant `markdown_github`.
+Inside `README.Rmd` it is already specified it will be `md_document` with variant `gfm`.
 
+#### Installing a feature branch (e.g. "branch") in development
+```R
+devtools::install_github("irenecrsn/gmat", ref = "branch")
+```
 #### Styling code following tidyverse [style guide](https://style.tidyverse.org/)
 ```R
 usethis::use_tidy_style() # rewrites files
