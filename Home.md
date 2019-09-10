@@ -1,5 +1,6 @@
 ### Useful links for development
 - CRAN guide, [Writing R extensions](https://cran.r-project.org/doc/manuals/R-exts.html).
+- [Windows builder](https://win-builder.r-project.org/)
 
 ### Useful commands for development
 #### Generate pdf manual (from bash console)
