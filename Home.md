@@ -25,6 +25,7 @@ devtools::install_github("irenecrsn/gmat", ref = "branch")
 ```R
 usethis::use_tidy_style() # rewrites files
 devtools::lint() # static check
+styler::style_dir() # style all R files in a directory
 ```
 
 #### Execute from ssh R script not linked to the terminal
@@ -32,10 +33,3 @@ devtools::lint() # static check
 screen -d -m Rscript <script.R> &
 ```
 In that way the process won't be killed even if the ssh connection times out.
-
-#### Git squash merge (to keep commit history as clean as possible)
-```bash
-git checkout master
-git merge --squash <branch>
-git commit
-```
